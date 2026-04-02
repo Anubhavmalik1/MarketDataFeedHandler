@@ -18,7 +18,7 @@ The system is engineered for **Zero-Copy Ingestion** and **Wait-Free Processing*
 *   **Latency Tracker**: A log-scale histogram providing nanosecond-precision profiling (P50, P99, P99.9) with < 20ns recording overhead.
 *   **Live Dashboard**: A high-efficiency terminal UI built with raw ANSI escape codes for zero-flicker real-time monitoring.
 
-https://github.com/user-attachments/assets/6696002d-4195-41a2-b995-52a2f014b51a
+https://github.com/user-attachments/assets/69d29569-3f75-4771-b5f6-bc3f6da62881
 
 ---
 
@@ -95,7 +95,7 @@ bash scripts/benchmark_latency.sh
 
 ### 4.1. Benchmark Profiling video:
 
-https://github.com/user-attachments/assets/48b6fe19-be9b-4638-8b5b-9b4530ba5d62
+https://github.com/user-attachments/assets/e6bd7609-6977-42b8-902c-9341e43dafd2
 
 ### 4.2. Benchmark Profiling output (latency_output.csv): 
 ```
